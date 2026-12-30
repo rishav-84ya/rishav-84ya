@@ -10,6 +10,8 @@ I'm **Rishav Chaurasiya**, a computer science and engineering student graduating
 
 ### [RIVA • Intelligent Virtual Assistant](https://github.com/rishav-84ya/RIVA)
 
+![Chat prompts go to Qwen3 8B and code prompts go to Qwen2.5 Coder 7B](art/routing.gif)
+
 I run separate Qwen models for chat and code on two T4 GPUs. For document questions, I embed passages and retrieve relevant text with FAISS or pgvector. A FastAPI bridge lets me use the same runtime from VS Code.
 
 [Open the dashboard](https://riva-ai.officialtips527.workers.dev/) · [Explore the architecture](https://github.com/rishav-84ya/RIVA/blob/main/docs/ARCHITECTURE.md) · [Try the notebook](https://github.com/rishav-84ya/RIVA/blob/main/kaggle/RIVA_Kaggle_All_In_One.ipynb)
@@ -22,6 +24,8 @@ I run separate Qwen models for chat and code on two T4 GPUs. For document questi
 | [Stock price analysis](https://github.com/rishav-84ya/stock-price-time-series-analysis) | I explored how share prices change over time using historical data. |
 
 ### [RIFTRUSH V45 • Pixel World](https://github.com/rishav-84ya/rift-rush-skybound-v45)
+
+[![Animated practice match in two Pixel World arenas](art/arena.gif)](https://rift-rush-skybound-v45.officialtips527.workers.dev/#watch)
 
 Outside my data projects, I build a Kotlin arena game for Android. One phone simulates the match while other players connect over a hotspot or an online relay. [Watch 12 seconds of gameplay](https://rift-rush-skybound-v45.officialtips527.workers.dev/#watch).
 
