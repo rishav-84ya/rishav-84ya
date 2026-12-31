@@ -29,6 +29,15 @@ I run separate Qwen models for chat and code on two T4 GPUs. For document questi
 
 Outside my data projects, I build a Kotlin arena game for Android. One phone simulates the match while other players connect over a hotspot or an online relay. [Watch 12 seconds of gameplay](https://rift-rush-skybound-v45.officialtips527.workers.dev/#watch).
 
+![Animated illustration of Rishav Chaurasiya](docs/project-motion.svg)
+
+## More projects
+
+- [EDU-SHARE](https://github.com/rishav-84ya/EDU-SHARE-A-Targeted-Knowledge-Exchange-Platform) · A shared campus library on Cloudflare
+- [Computer vision](https://github.com/rishav-84ya/multi-person-computer-vision-analytics-Starting-GitHub-profile-setup-session) · Person tracking and zone events
+- [IPL innings prediction](https://github.com/rishav-84ya/IPL-Score-Predictor-using-Deep-Learning) · A score estimator evaluated by match
+- [Text classification](https://github.com/rishav-84ya/Classification-of-Text-Documents-using-Naive-Bayes) · A Naive Bayes baseline on synthetic documents
+
 ## Languages and tools
 
 ![Python, JavaScript, Java, C, C++, PHP, PostgreSQL, TensorFlow, PyTorch, scikit-learn and Git](https://skillicons.dev/icons?i=python,js,java,c,cpp,php,postgres,tensorflow,pytorch,sklearn,git&perline=11)
@@ -42,3 +51,11 @@ Outside my data projects, I build a Kotlin arena game for Android. One phone sim
 [![105 contributions across 17 active days in the year ending 30 December 2026](art/contributions.gif)](https://github.com/rishav-84ya?tab=overview)
 
 Snapshot through 30 December 2026 · [Browse my repositories](https://github.com/rishav-84ya?tab=repositories)
+
+---
+
+<p align="center">
+  <a href="https://github.com/rishav-84ya"><img src="art/rishav.png" width="54" height="54" alt="Rishav Chaurasiya pixel portrait"></a><br>
+  <strong>Rishav Chaurasiya</strong><br>
+  <a href="https://github.com/rishav-84ya">GitHub profile · @rishav-84ya</a> &nbsp; · &nbsp; <a href="https://github.com/rishav-84ya/rishav-84ya">Repository</a> &nbsp; · &nbsp; <a href="https://github.com/rishav-84ya?tab=repositories">All projects</a>
+</p>
